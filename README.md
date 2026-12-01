@@ -1,16 +1,12 @@
-## Hi there 👋
+# Junior Business Analyst
 
-<!--
-**annvvk/annvvk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Professional Profile
+Results-oriented Junior Business Analyst with a solid foundation in business analysis and requirements engineering. Skilled in analyzing business needs, structuring information, and translating stakeholder requests into clear, actionable technical specifications. Focused on delivering effective solutions that align business objectives with technical capabilities.
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Key Skills
+* **Requirements Engineering: Elicitation, Analysis, Documentation, Functional & Non-Functional Requirements**
+* **Business Analysis: Stakeholder Analysis, Business Rules, User Stories, Use Cases, Acceptance Criteria**
+* **Agile Methodologies: Scrum, Kanban, Product Backlog, Sprint Planning Fundamentals**
+*  **Technical Skills: SQL Basics, Database Fundamentals, API Fundamentals, Postman Basics, Frontend & Backend Concepts**
+*  **Development Processes: SDLC, Git & GitHub Fundamentals**
+*  **Core Competencies: Analytical Thinking, Problem-Solving, Requirements Structuring, Communication**
