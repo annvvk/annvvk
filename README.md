@@ -10,3 +10,9 @@ Results-oriented Junior Business Analyst with a solid foundation in business ana
 *  **Technical Skills: SQL Basics, Database Fundamentals, API Fundamentals, Postman Basics, Frontend & Backend Concepts**
 *  **Development Processes: SDLC, Git & GitHub Fundamentals**
 *  **Core Competencies: Analytical Thinking, Problem-Solving, Requirements Structuring, Communication**
+* **AI Tools: AI-Assisted Research, Brainstorming, Information Analysis & Structuring**
+* **Modeling & Prototyping: UML, BPMN, Prototyping Fundamentals (Currently Learning)**
+
+  ### Languages
+  * **Slovak: Advanced**
+  *  **English: Beginner**
